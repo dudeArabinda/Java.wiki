@@ -4,3 +4,5 @@
 2.Edit Distance Dynamic programming[EditDistance.java](https://github.com/dudeArabinda/Java/blob/master/EDITDISTENCE)
 
 3.Graph traversal[BFS](https://github.com/dudeArabinda/Java/blob/master/BFS(graph%20traversal))
+
+4.Graph traversal[DFS](https://github.com/dudeArabinda/Java/blob/master/DFS)
