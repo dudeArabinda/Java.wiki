@@ -18,3 +18,5 @@
 9.NumberOfFullNodes[NumberOfFullNodes](https://github.com/dudeArabinda/Java/blob/master/NumberOfFullNodes)
 
 10.NumberOFLeafNodes[NumberOfLeafNodes](https://github.com/dudeArabinda/Java/blob/master/NUmberOfLeavesNodes)
+
+11.PrintAllAncestor[printAllAncestor](https://github.com/dudeArabinda/Java/blob/master/printAllAncestor)
