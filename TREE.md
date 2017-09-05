@@ -3,3 +3,5 @@ Binary Search Tree[BST](https://github.com/dudeArabinda/Java/blob/master/Binary%
 HasPathSum[HasPathSum](https://github.com/dudeArabinda/Java/blob/master/HasPathSum)
 
 IsBalancedBst[isBalancedBst](https://github.com/dudeArabinda/Java/blob/master/IsBalancedBst)
+
+NumberOfFullNodes[NumberOfFullNodes](https://github.com/dudeArabinda/Java/blob/master/NumberOfFullNodes)
