@@ -12,3 +12,5 @@
 6.Binary Search Tree[BST](https://github.com/dudeArabinda/Java/blob/master/Binary%20Search%20tree(BST))
 
 7.hasPathSum(BST)[HasPathSum](https://github.com/dudeArabinda/Java/blob/master/HasPathSum)
+
+8.isBalancedBst[IsBalancedBst](https://github.com/dudeArabinda/Java/blob/master/IsBalancedBst)
