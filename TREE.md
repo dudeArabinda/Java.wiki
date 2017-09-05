@@ -7,3 +7,5 @@ IsBalancedBst[isBalancedBst](https://github.com/dudeArabinda/Java/blob/master/Is
 NumberOfFullNodes[NumberOfFullNodes](https://github.com/dudeArabinda/Java/blob/master/NumberOfFullNodes)
 
 NumberOfLeafNodes[NumberOfLeafNodes](https://github.com/dudeArabinda/Java/blob/master/NUmberOfLeavesNodes)
+
+printAllAncestor[PrintAllAncestor](https://github.com/dudeArabinda/Java/blob/master/printAllAncestor)
