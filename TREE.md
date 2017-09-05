@@ -11,3 +11,5 @@ NumberOfLeafNodes[NumberOfLeafNodes](https://github.com/dudeArabinda/Java/blob/m
 printAllAncestor[PrintAllAncestor](https://github.com/dudeArabinda/Java/blob/master/printAllAncestor)
 
 SortedArrayToBst[SortedArrayToBSt](https://github.com/dudeArabinda/Java/blob/master/SortedArrayToBst)
+
+TreeToLinkedList[TreeToLinkedList](https://github.com/dudeArabinda/Java/blob/master/TreeToLinkedList)
