@@ -9,3 +9,5 @@ NumberOfFullNodes[NumberOfFullNodes](https://github.com/dudeArabinda/Java/blob/m
 NumberOfLeafNodes[NumberOfLeafNodes](https://github.com/dudeArabinda/Java/blob/master/NUmberOfLeavesNodes)
 
 printAllAncestor[PrintAllAncestor](https://github.com/dudeArabinda/Java/blob/master/printAllAncestor)
+
+SortedArrayToBst[SortedArrayToBSt](https://github.com/dudeArabinda/Java/blob/master/SortedArrayToBst)
