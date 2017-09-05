@@ -14,3 +14,5 @@
 7.hasPathSum(BST)[HasPathSum](https://github.com/dudeArabinda/Java/blob/master/HasPathSum)
 
 8.isBalancedBst[IsBalancedBst](https://github.com/dudeArabinda/Java/blob/master/IsBalancedBst)
+
+9.NumberOfFullNodes[NumberOfFullNodes](https://github.com/dudeArabinda/Java/blob/master/NumberOfFullNodes)
