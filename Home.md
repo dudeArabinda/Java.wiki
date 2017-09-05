@@ -22,3 +22,5 @@
 11.PrintAllAncestor[printAllAncestor](https://github.com/dudeArabinda/Java/blob/master/printAllAncestor)
 
 12.sortedArrayToBst[SortedArrayToBSt](https://github.com/dudeArabinda/Java/blob/master/SortedArrayToBst)
+
+13.TreeToLinkedList[TreeToLinkedLIst](https://github.com/dudeArabinda/Java/blob/master/TreeToLinkedList)
