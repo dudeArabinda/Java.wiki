@@ -1,1 +1,1 @@
-[GRAPH](https://github.com/dudeArabinda/Java/blob/master/DFS)
+https://github.com/dudeArabinda/Java/wiki/Graph
