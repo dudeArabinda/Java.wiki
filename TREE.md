@@ -5,3 +5,5 @@ HasPathSum[HasPathSum](https://github.com/dudeArabinda/Java/blob/master/HasPathS
 IsBalancedBst[isBalancedBst](https://github.com/dudeArabinda/Java/blob/master/IsBalancedBst)
 
 NumberOfFullNodes[NumberOfFullNodes](https://github.com/dudeArabinda/Java/blob/master/NumberOfFullNodes)
+
+NumberOfLeafNodes[NumberOfLeafNodes](https://github.com/dudeArabinda/Java/blob/master/NUmberOfLeavesNodes)
