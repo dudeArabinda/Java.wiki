@@ -13,3 +13,5 @@ printAllAncestor[PrintAllAncestor](https://github.com/dudeArabinda/Java/blob/mas
 SortedArrayToBst[SortedArrayToBSt](https://github.com/dudeArabinda/Java/blob/master/SortedArrayToBst)
 
 TreeToLinkedList[TreeToLinkedList](https://github.com/dudeArabinda/Java/blob/master/TreeToLinkedList)
+
+DistanceRootToGIvenNOde[DistanceRootToGivenNode](https://github.com/dudeArabinda/Java/blob/master/DistanceRootToGivenNode)
