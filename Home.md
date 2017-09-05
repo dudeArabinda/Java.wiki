@@ -20,3 +20,5 @@
 10.NumberOFLeafNodes[NumberOfLeafNodes](https://github.com/dudeArabinda/Java/blob/master/NUmberOfLeavesNodes)
 
 11.PrintAllAncestor[printAllAncestor](https://github.com/dudeArabinda/Java/blob/master/printAllAncestor)
+
+12.sortedArrayToBst[SortedArrayToBSt](https://github.com/dudeArabinda/Java/blob/master/SortedArrayToBst)
