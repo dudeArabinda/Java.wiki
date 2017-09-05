@@ -10,3 +10,5 @@
 5.MST(greedy algo)[PRIM"S](https://github.com/dudeArabinda/Java/blob/master/Prime's%20algorithm(MST))
 
 6.Binary Search Tree[BST](https://github.com/dudeArabinda/Java/blob/master/Binary%20Search%20tree(BST))
+
+7.hasPathSum(BST)[HasPathSum](https://github.com/dudeArabinda/Java/blob/master/HasPathSum)
