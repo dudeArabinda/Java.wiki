@@ -26,3 +26,5 @@
 13.TreeToLinkedList[TreeToLinkedLIst](https://github.com/dudeArabinda/Java/blob/master/TreeToLinkedList)
 
 14.DistanceRootToGivenNode[DistanceRootToGivenNode](https://github.com/dudeArabinda/Java/blob/master/DistanceRootToGivenNode)
+
+15.FractionalKnapsack(greedy)[FractionalKnapsack](https://github.com/dudeArabinda/Java/blob/master/FractionalKnapsack)
