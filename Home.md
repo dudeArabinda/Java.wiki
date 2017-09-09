@@ -30,3 +30,5 @@
 15.FractionalKnapsack(greedy)[FractionalKnapsack](https://github.com/dudeArabinda/Java/blob/master/FractionalKnapsack)
 
 16.ActivitySelectionProblem(greedy)[ActivitySelection](https://github.com/dudeArabinda/Java/blob/master/ActivitySelectionProblem)
+
+17.JobsequencingWithDeadLine(greedy)[JobSequencing](https://github.com/dudeArabinda/Java/blob/master/JobSequencingWithDeadLine)
